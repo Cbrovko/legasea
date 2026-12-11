@@ -1,0 +1,5 @@
+/build.mjs /404 404
+/content.mjs /404 404
+/src/* /404 404
+/package.json /404 404
+/package-lock.json /404 404
