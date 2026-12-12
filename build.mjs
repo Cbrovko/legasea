@@ -135,8 +135,9 @@ const footer = (l) => {
       <a href="/${l}/contact/">${c.nav_contact}</a>
     </div>
   </div>
-</footer>
-<div class="wrap foot-mark"><img src="/assets/img/brand/logo-white.png" alt="Legasea" width="1280" height="720" loading="lazy"></div>
+  <div class="wrap foot-mark">
+    <img src="/assets/img/brand/logo-white.png" alt="Legasea" width="1280" height="720" loading="lazy">
+  </div>
 </footer>
 <script src="/assets/js/main.js?v=${JS_VER}"></script>
 </body>
