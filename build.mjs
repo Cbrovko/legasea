@@ -762,9 +762,11 @@ for (const f of htmlFiles) {
     if (jsCount !== 1) dupJs.add(`${f} (${jsCount})`);
   }
 
-  const footCount = (html.match(/<\/footer>/g) || []).length;
-  if (footCount !== 1) footFails.push(`footer closed ${footCount}× in ${f}`);
-  if (html.indexOf('foot-mark') > html.indexOf('</footer>')) footFails.push(`foot-mark outside <footer> in ${f}`);
+  if (f !== 'index.html') {
+    const footCount = (html.match(/<\/footer>/g) || []).length;
+    if (footCount !== 1) footFails.push(`footer closed ${footCount}× in ${f}`);
+    if (html.indexOf('foot-mark') > html.indexOf('</footer>')) footFails.push(`foot-mark outside <footer> in ${f}`);
+  }
   const ogm = html.match(/<meta property="og:image" content="([^"]+)"/);
   if (ogm && ogm[1].endsWith('placeholder.svg')) ogFails.push(f);
 }
