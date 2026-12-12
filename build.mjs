@@ -15,6 +15,7 @@ const STRICT = process.argv.includes('--strict');
 const BOOK = (l) => `${BOOKING_BASE}/${l}/`;
 const FALLBACK = '/assets/img/placeholder.svg';
 const OG = '/assets/img/brand/og.jpg';
+const OG_LOCALE = { en: 'en_GB', pt: 'pt_PT', fr: 'fr_FR', es: 'es_ES' };
 const IMG_RE = /\.(webp|jpe?g|png|avif|svg)$/i;
 
 /* ── sources ──────────────────────────────────────────────── */
@@ -80,7 +81,10 @@ const head = (l, path, og = OG) => `<!doctype html>
 <meta property="og:title" content="${C[l].title}">
 <meta property="og:description" content="${C[l].desc}">
 <meta property="og:image" content="${BASE}${og}">
+<meta property="og:image:alt" content="${C[l].title}">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Legasea">
+<meta property="og:locale" content="${OG_LOCALE[l]}">
 <link rel="icon" href="/assets/img/brand/favicon.png" sizes="512x512" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/brand/favicon.png">
 <meta name="theme-color" content="#002142">
@@ -711,7 +715,6 @@ write('index.html', `<!doctype html>
 <meta charset="utf-8">
 <meta http-equiv="refresh" content="0;url=/en/">
 <link rel="canonical" href="/en/">
-<link rel="icon" href="/assets/img/brand/favicon.png" sizes="512x512" type="image/png">
 <link rel="icon" href="/assets/img/brand/favicon.png" sizes="512x512" type="image/png">
 </head>
 <body></body>
