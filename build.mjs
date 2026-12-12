@@ -14,6 +14,7 @@ import { ROOM_DATA, ROOM_UI } from './i18n/rooms.mjs';
 const STRICT = process.argv.includes('--strict');
 const BOOK = (l) => `${BOOKING_BASE}/${l}/`;
 const FALLBACK = '/assets/img/placeholder.svg';
+const OG = '/assets/img/brand/og.jpg';
 const IMG_RE = /\.(webp|jpe?g|png|avif|svg)$/i;
 
 /* ── sources ──────────────────────────────────────────────── */
@@ -69,7 +70,7 @@ const mobileFor = (src) => {
 
 /* ── partials ─────────────────────────────────────────────── */
 
-const head = (l, path, og = FALLBACK) => `<!doctype html>
+const head = (l, path, og = OG) => `<!doctype html>
 <html lang="${l}">
 <head>
 <meta charset="utf-8">
@@ -429,7 +430,7 @@ const galleryPage = (l) => {
     <div class="gal-grid">${items.map(x => `<img src="${x.src}" alt="${x.alt}" loading="lazy">`).join('')}</div>
   </div>`;
 
-  return `${head(l, '/gallery/')}
+  return `${head(l, '/gallery/', houseImgs()[0] || FALLBACK)}
 ${topbar(l, '/gallery/')}
 <section class="page-hero">
   <div class="wrap">
@@ -567,7 +568,7 @@ ${footer(l)}`;
 
 const aboutPage = (l) => {
   const c = C[l];
-  return `${head(l, '/about/')}
+  return `${head(l, '/about/', firstHouse())}
 ${topbar(l, '/about/')}
 <section class="page-hero">
   <div class="wrap">
@@ -710,6 +711,8 @@ write('index.html', `<!doctype html>
 <meta charset="utf-8">
 <meta http-equiv="refresh" content="0;url=/en/">
 <link rel="canonical" href="/en/">
+<link rel="icon" href="/assets/img/brand/favicon.png" sizes="512x512" type="image/png">
+<link rel="icon" href="/assets/img/brand/favicon.png" sizes="512x512" type="image/png">
 </head>
 <body></body>
 </html>`);
@@ -736,6 +739,7 @@ const missing = new Set();
 const undefineds = new Set();
 const dupCss = new Set();
 const dupJs = new Set();
+const footFails = [];
 const contentGaps = [];
 const roomGaps = [];
 const amGaps = [];
@@ -756,6 +760,10 @@ for (const f of htmlFiles) {
     if (cssCount !== 1) dupCss.add(`${f} (${cssCount})`);
     if (jsCount !== 1) dupJs.add(`${f} (${jsCount})`);
   }
+
+  const footCount = (html.match(/<\/footer>/g) || []).length;
+  if (footCount !== 1) footFails.push(`footer closed ${footCount}× in ${f}`);
+  if (html.indexOf('foot-mark') > html.indexOf('</footer>')) footFails.push(`foot-mark outside <footer> in ${f}`);
 }
 
 const KEYS = [
@@ -839,13 +847,12 @@ if (dupCss.size) {
   [...dupCss].forEach(x => warn.push('    ' + x));
 }
 if (dupJs.size) {
-    const footCount = (html.match(/<\/footer>/g) || []).length;
-  if (footCount !== 1) fatal.push(`footer closed ${footCount}× in ${f}`);
-  if (html.indexOf('foot-mark') > html.indexOf('</footer>')) {
-    fatal.push(`foot-mark rendered outside <footer> in ${f}`);
-  }
   warn.push(`script count ≠ 1 in ${dupJs.size} page(s):`);
   [...dupJs].forEach(x => warn.push('    ' + x));
+}
+if (footFails.length) {
+  fatal.push(`footer structure broken in ${footFails.length} page(s):`);
+  footFails.forEach(x => fatal.push('    ' + x));
 }
 if (contentGaps.length) {
   warn.push(`${contentGaps.length} content key(s) missing from content.mjs:`);
