@@ -836,6 +836,11 @@ if (dupCss.size) {
   [...dupCss].forEach(x => warn.push('    ' + x));
 }
 if (dupJs.size) {
+    const footCount = (html.match(/<\/footer>/g) || []).length;
+  if (footCount !== 1) fatal.push(`footer closed ${footCount}× in ${f}`);
+  if (html.indexOf('foot-mark') > html.indexOf('</footer>')) {
+    fatal.push(`foot-mark rendered outside <footer> in ${f}`);
+  }
   warn.push(`script count ≠ 1 in ${dupJs.size} page(s):`);
   [...dupJs].forEach(x => warn.push('    ' + x));
 }
