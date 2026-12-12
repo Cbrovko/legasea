@@ -765,6 +765,8 @@ for (const f of htmlFiles) {
   const footCount = (html.match(/<\/footer>/g) || []).length;
   if (footCount !== 1) footFails.push(`footer closed ${footCount}× in ${f}`);
   if (html.indexOf('foot-mark') > html.indexOf('</footer>')) footFails.push(`foot-mark outside <footer> in ${f}`);
+  const ogm = html.match(/<meta property="og:image" content="([^"]+)"/);
+  if (ogm && ogm[1].endsWith('placeholder.svg')) ogFails.push(f);
 }
 
 const KEYS = [
@@ -854,6 +856,10 @@ if (dupJs.size) {
 if (footFails.length) {
   fatal.push(`footer structure broken in ${footFails.length} page(s):`);
   footFails.forEach(x => fatal.push('    ' + x));
+}
+if (ogFails.length) {
+  fatal.push(`og:image is the placeholder in ${ogFails.length} page(s):`);
+  ogFails.forEach(x => fatal.push('    ' + x));
 }
 if (contentGaps.length) {
   warn.push(`${contentGaps.length} content key(s) missing from content.mjs:`);
