@@ -80,6 +80,9 @@ const head = (l, path, og = FALLBACK) => `<!doctype html>
 <meta property="og:description" content="${C[l].desc}">
 <meta property="og:image" content="${BASE}${og}">
 <meta property="og:type" content="website">
+<link rel="icon" href="/assets/img/brand/favicon.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/brand/favicon.png">
+<meta name="theme-color" content="#002142">
 <link rel="canonical" href="${BASE}/${l}${path}">
 ${LANGS.map(x => `<link rel="alternate" hreflang="${x}" href="${BASE}/${x}${path}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${BASE}/en${path}">
