@@ -839,10 +839,10 @@ footer .wrap.foot-mark{
   padding-top:clamp(28px,4vw,44px);
   border-top:1px solid rgba(255,255,255,.14);
 }
-.foot-mark img{
+footer .foot-mark img{
   width:min(300px,55vw);
   height:auto;
-  mix-blend-mode:lighten;
+  mix-blend-mode:screen;
 }
 
 /* ---------- interior page rhythm ---------- */
