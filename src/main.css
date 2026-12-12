@@ -842,6 +842,7 @@ footer .wrap.foot-mark{
 footer .foot-mark img{
   width:min(300px,55vw);
   height:auto;
+  filter:contrast(2.4);
   mix-blend-mode:screen;
 }
 
