@@ -52,7 +52,7 @@ ui: {
   about_p2: 'Antigua casa familiar, Legasea ha sido restaurada para preservar su encanto y carácter originales. Hoy ofrece una estancia independiente en el corazón de Cascais, combinando la historia de la casa con la libertad y la sencillez de descubrir la villa a su propio ritmo.',
   faq_eyebrow: 'FAQ', faq_h1: 'Preguntas frecuentes.', faq_p: 'Lo esencial de una estancia en Legasea.',
   terms_eyebrow: 'Términos', terms_h1: 'Términos y condiciones.',
-  contact_page_eyebrow: 'Contacto', contact_page_h1: 'Escríbanos.',
+  contact_page_eyebrow: 'Contacto', contact_page_h1: 'Hablemos.',
   contact_page_p: '¿Dudas sobre una habitación, fechas, una residencia o la casa? Escríbanos. Estaremos encantados de ayudarle.',
   contact_bookings: 'Reservas', contact_assistance: 'Asistencia',
   contact_address: 'Dirección', contact_address_v: 'Cascais, Portugal',
