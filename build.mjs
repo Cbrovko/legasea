@@ -806,7 +806,7 @@ const KEYS = [
   'faq_eyebrow', 'faq_h1', 'faq_p',
   'terms_eyebrow', 'terms_h1',
   'contact_page_eyebrow', 'contact_page_h1', 'contact_page_p',
-  'contact_bookings', 'contact_assistance', 'contact_address', 'contact_address_v',
+'contact_bookings', 'contact_assistance', 'contact_address', 'contact_address_v', 'contact_phone',
   'form_name', 'form_email', 'form_msg', 'form_send', 'form_ok', 'form_err'
 ];
 
