@@ -743,6 +743,7 @@ const dupCss = new Set();
 const dupJs = new Set();
 const footFails = [];
 const ogFails = [];
+const assistFails = [];
 const contentGaps = [];
 const roomGaps = [];
 const amGaps = [];
