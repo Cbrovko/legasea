@@ -772,6 +772,7 @@ for (const f of htmlFiles) {
   }
   const ogm = html.match(/<meta property="og:image" content="([^"]+)"/);
   if (ogm && ogm[1].endsWith('placeholder.svg')) ogFails.push(f);
+  if (html.includes('assistencia@legasea.pt')) assistFails.push(f);
 }
 
 const KEYS = [
@@ -870,6 +871,12 @@ if (contentGaps.length) {
   warn.push(`${contentGaps.length} content key(s) missing from content.mjs:`);
   contentGaps.forEach(x => warn.push('    ' + x));
 }
+
+if (assistFails.length) {
+  fatal.push(`assistencia@legasea.pt still present in ${assistFails.length} page(s):`);
+  assistFails.forEach(x => fatal.push('    ' + x));
+}
+
 if (roomGaps.length) {
   warn.push(`room data incomplete (${roomGaps.length}):`);
   roomGaps.forEach(x => warn.push('    ' + x));
