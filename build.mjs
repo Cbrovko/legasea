@@ -144,7 +144,7 @@ const footer = (l) => {
     </div>
   </div>
   <div class="wrap foot-mark">
-    <img src="/assets/img/brand/logo-white.png" alt="Legasea" width="1280" height="720" loading="lazy">
+    <img src="/assets/img/brand/mark-white.png" alt="Legasea" width="1280" height="720" loading="lazy">
   </div>
 </footer>
 <script src="/assets/js/main.js?v=${JS_VER}"></script>
