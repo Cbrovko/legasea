@@ -53,7 +53,7 @@ ui: {
   faq_eyebrow: 'FAQ', faq_h1: 'Preguntas frecuentes.', faq_p: 'Lo esencial de una estancia en Legasea.',
   terms_eyebrow: 'Términos', terms_h1: 'Términos y condiciones.',
   contact_page_eyebrow: 'Contacto', contact_page_h1: 'Hablemos.',
-  contact_page_p: '¿Dudas sobre una habitación, fechas, una residencia o la casa? Escríbanos. Estaremos encantados de ayudarle.',
+  contact_page_p: 'Dudas sobre una habitación, fechas o una residencia — llámenos o escríbanos. Le ayudaremos a planificar su estancia en Cascais.',
   contact_bookings: 'Reservas', contact_assistance: 'Asistencia',
   contact_address: 'Dirección', contact_address_v: 'Cascais, Portugal',
   form_name: 'Nombre', form_email: 'Email', form_msg: 'Mensaje', form_send: 'Enviar mensaje',
