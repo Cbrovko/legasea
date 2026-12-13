@@ -662,6 +662,10 @@ ${topbar(l, '/contact/')}
         <a href="mailto:reservas@legasea.pt">reservas@legasea.pt</a>
       </div>
       <div class="contact-block">
+        <h3>${c.contact_phone}</h3>
+        <a href="tel:+351968485495">+351 968 485 495</a>
+      </div>
+      <div class="contact-block">
         <h3>${c.contact_address}</h3>
         <p>${c.contact_address_v}</p>
       </div>
