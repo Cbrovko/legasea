@@ -513,6 +513,10 @@ ${topbar(l, `/private-residences/${r.slug}/`)}
       <h3>${c.res_amenities}</h3>
       <ul class="amen-grid">${t.amenities.map(a => `<li class="amen-item">${a}</li>`).join('')}</ul>
     </div>
+    <div class="contact-block res-contact">
+      <h3>${c.contact_bookings}</h3>
+      <a href="mailto:reservas@legasea.pt">reservas@legasea.pt</a>
+    </div>
     <a class="backlink" href="/${l}/private-residences/">${c.res_back}</a>
   </div>
 </section>
@@ -655,10 +659,6 @@ ${topbar(l, '/contact/')}
       <div class="contact-block">
         <h3>${c.contact_bookings}</h3>
         <a href="mailto:reservas@legasea.pt">reservas@legasea.pt</a>
-      </div>
-      <div class="contact-block">
-        <h3>${c.contact_assistance}</h3>
-        <a href="mailto:assistencia@legasea.pt">assistencia@legasea.pt</a>
       </div>
       <div class="contact-block">
         <h3>${c.contact_address}</h3>
