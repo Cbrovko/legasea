@@ -125,7 +125,8 @@ const footer = (l) => {
     <div class="foot-col">
       <h4>${c.foot_contact}</h4>
       <a href="mailto:reservas@legasea.pt">reservas@legasea.pt</a>
-      <span>Cascais, Portugal</span>
+      <a href="tel:+351968485495">+351 968 485 495</a>
+      <span>${c.contact_address_v}</span>
     </div>
     <div class="foot-col">
       <h4>${c.foot_explore}</h4>
