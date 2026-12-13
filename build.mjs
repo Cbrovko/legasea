@@ -14,7 +14,7 @@ import { ROOM_DATA, ROOM_UI } from './i18n/rooms.mjs';
 const STRICT = process.argv.includes('--strict');
 const BOOK = (l) => `${BOOKING_BASE}/${l}/`;
 const FALLBACK = '/assets/img/placeholder.svg';
-const OG = '/assets/img/brand/og.jpg';
+const OG = '/assets/img/brand/og.png';
 const OG_LOCALE = { en: 'en_GB', pt: 'pt_PT', fr: 'fr_FR', es: 'es_ES' };
 const IMG_RE = /\.(webp|jpe?g|png|avif|svg)$/i;
 
