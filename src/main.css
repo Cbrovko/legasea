@@ -908,12 +908,13 @@ footer .foot-mark img{
 .room-cta{padding-block:clamp(48px,6vw,80px)}
 
 /* ── connecting room: Fisherman → Surfer ──────────────────── */
+.room-gallery:has(+ .room-annexe){padding-bottom:clamp(24px,3vw,40px)}
 .room-annexe{padding-block:clamp(48px,6vw,88px)}
-.room-annexe .annexe-head{
+.room-annexe .wrap{
   border-top:1px solid var(--line);
-  padding-top:clamp(36px,4.5vw,60px);
-  max-width:660px;
+  padding-top:clamp(32px,4vw,52px);
 }
+.room-annexe .annexe-head{max-width:660px}
 .room-annexe h2{margin-bottom:.55em}
 .room-annexe p{color:var(--ink-soft)}
 .room-annexe .gallery{margin-top:clamp(28px,3.5vw,44px)}
