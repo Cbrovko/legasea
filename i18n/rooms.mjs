@@ -130,7 +130,6 @@ export const ROOM_DATA = {
       }
     },
     i18n: {
-    i18n: {
       en: {
         name: "Fisherman's Room",
         copy: 'Private double or twin, up to three people. 25 m² with a double bed and a sofa-bed for one more, and a private bathroom.',
