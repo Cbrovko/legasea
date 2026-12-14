@@ -103,7 +103,7 @@ export const ROOM_DATA = {
     i18n: {
       en: {
         name: "Fisherman's Room",
-        copy: 'Private double or twin, up to four people. 25 m² with a double bed and a sofa-bed for two more, and a private bathroom.',
+        copy: 'Private double or twin, up to three people. 25 m² with a double bed and a sofa-bed for one more, and a private bathroom.',
         story_title: 'August, the Fisherman',
         story: [
           'August is the eldest of seven brothers. Their resilience was proven when the family had to move to Fragateira, a coastal village with little more than three hundred people. He was the first of the seven brothers to make friends, and became the example of how one should adapt to the new circumstances of life. Change is a new beginning, and knowing how to be happy from it is a necessary formula. August was ahead of his time and started fishing as soon as he arrived in Fragateira.',
@@ -112,7 +112,7 @@ export const ROOM_DATA = {
       },
       pt: {
         name: 'Quarto do Pescador',
-        copy: 'Casal ou duas individuais, até quatro pessoas. 25 m² com cama de casal e sofá-cama para mais dois, e casa de banho privada.',
+        copy: 'Casal ou duas individuais, até três pessoas. 25 m² com cama de casal e sofá-cama para mais uma pessoa, e casa de banho privada.',
         story_title: 'August, o Pescador',
         story: [
           'August é o mais velho de sete irmãos. A resiliência da família foi posta à prova quando tiveram de se mudar para a Fragateira, uma aldeia costeira com pouco mais de trezentas pessoas. Foi o primeiro dos sete irmãos a fazer amigos, e tornou-se o exemplo de como nos devemos adaptar às novas circunstâncias da vida. Mudar é começar de novo, e saber ser feliz com isso é uma fórmula necessária. August estava à frente do seu tempo e começou a pescar assim que chegou à Fragateira.',
