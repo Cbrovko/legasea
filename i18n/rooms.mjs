@@ -79,7 +79,7 @@ export const ROOM_UI = {
     common_original: 'Todos los huéspedes tienen acceso a las distintas zonas comunes: patio principal, jardín, co-work, tienda, salón, duchas, wc y terraza superior donde se imparten clases de Yoga y Ginástica Natural.',
     bed: {
       double_twin: 'Cama de matrimonio o dos individuales',
-      double_sofa: 'Cama de matrimonio + sofá-cama para dos',
+      double_sofa: 'Cama de matrimonio + sofá-cama',
       double_twin_sofa: 'Cama de matrimonio o dos individuales + sofá-cama para dos',
       suite: 'Suite: dormitorio (matrimonio o dos individuales) + salón con dos individuales'
     },
