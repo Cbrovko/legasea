@@ -121,7 +121,7 @@ export const ROOM_DATA = {
       },
       fr: {
         name: 'Chambre du Pêcheur',
-        copy: "Lit double ou deux lits simples, jusqu'à quatre personnes. 25 m² avec un lit double et un canapé-lit pour deux personnes de plus, et une salle de bain privative.",
+        copy: "Lit double ou deux lits simples, jusqu'à trois personnes. 25 m² avec un lit double et un canapé-lit pour une personne de plus, et une salle de bain privative.",
         story_title: 'August, le Pêcheur',
         story: [
           "August est l'aîné de sept frères. La résilience de la famille a été mise à l'épreuve lorsqu'elle a dû s'installer à Fragateira, un village côtier de à peine plus de trois cents habitants. Il fut le premier des sept frères à se faire des amis, et devint l'exemple de la façon dont on s'adapte aux nouvelles circonstances de la vie. Changer, c'est commencer autre chose, et savoir en être heureux est une formule nécessaire. August était en avance sur son temps et s'est mis à pêcher dès son arrivée à Fragateira.",
