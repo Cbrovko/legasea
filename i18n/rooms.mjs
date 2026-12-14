@@ -130,7 +130,7 @@ export const ROOM_DATA = {
       },
       es: {
         name: 'Habitación del Pescador',
-        copy: 'Cama de matrimonio o dos individuales, hasta cuatro personas. 25 m² con cama de matrimonio y sofá-cama para dos más, y baño privado.',
+        copy: 'Cama de matrimonio o dos individuales, hasta tres personas. 25 m² con cama de matrimonio y sofá-cama para una persona más, y baño privado.',
         story_title: 'August, el Pescador',
         story: [
           'August es el mayor de siete hermanos. La resiliencia de la familia quedó demostrada cuando tuvieron que mudarse a Fragateira, un pueblo costero de poco más de trescientas personas. Fue el primero de los siete hermanos en hacer amigos, y se convirtió en el ejemplo de cómo adaptarse a las nuevas circunstancias de la vida. Cambiar es empezar de nuevo, y saber ser feliz con ello es una fórmula necesaria. August se adelantó a su tiempo y empezó a pescar en cuanto llegó a Fragateira.',
