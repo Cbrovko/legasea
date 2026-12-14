@@ -374,7 +374,7 @@ const roomPage = (l, r) => {
     ? `<section class="room-annexe">
   <div class="wrap">
     <div class="annexe-head reveal">
-      <span class="eyebrow">${ax.eyebrow}</span>
+      <span class="eyebrow">${ax.eyebrow} · ${ax.name}</span>
       <h2>${ax.title}</h2>
       <p>${ax.p}</p>
     </div>
