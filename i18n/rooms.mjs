@@ -7,7 +7,7 @@ export const ROOM_UI = {
     common_original: 'All guests have access to the various common areas: main courtyard, garden, co-work, shop, living-room, showers, wc, and upper terrace where Yoga and Ginástica Natural classes take place.',
     bed: {
       double_twin: 'Double bed or two singles',
-      double_sofa: 'Double bed + sofa-bed for two',
+      double_sofa: 'Double bed + sofa-bed',
       double_twin_sofa: 'Double or two singles + sofa-bed for two',
       suite: 'Suite: bedroom (double or two singles) + living area with two singles'
     },
@@ -99,7 +99,7 @@ export const ROOM_UI = {
 
 export const ROOM_DATA = {
   fisherman: {
-    cap: 4, size: 25, beds: 'double_sofa',
+    cap: 3, size: 25, beds: 'double_sofa',
     i18n: {
       en: {
         name: "Fisherman's Room",
