@@ -363,9 +363,17 @@ const roomPage = (l, r) => {
 
   const commonText = INCLUDE_ORIGINAL_CLAIMS ? u.common_original : u.common_p;
 
-  const gallery = rest.length
-    ? `<section class="room-gallery">
-  <div class="wrap"><div class="gallery">${rest.map(src => `<img src="${src}" alt="${t.name}" loading="lazy">`).join('')}</div></div>
+  const ax = annexe ? (annexe.i18n[l] || annexe.i18n.en) : null;
+  const annexeHTML = ax && annexeImgs.length
+    ? `<section class="room-annexe">
+  <div class="wrap">
+    <div class="annexe-head reveal">
+      <span class="eyebrow">${ax.eyebrow}</span>
+      <h2>${ax.title}</h2>
+      <p>${ax.p}</p>
+    </div>
+    <div class="gallery">${annexeImgs.map(src => `<img src="${src}" alt="${ax.name}" loading="lazy">`).join('')}</div>
+  </div>
 </section>`
     : '';
 
