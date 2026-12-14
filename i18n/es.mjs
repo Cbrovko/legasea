@@ -1,8 +1,8 @@
-export default {
+﻿export default {
 ui: {
   title: 'Legasea — Una casa histórica en el corazón de Cascais',
   desc: 'Alójese en el corazón de Cascais. Una casa histórica, una estancia independiente, la libertad de descubrir la villa a su ritmo.',
-  nav_rooms: 'Habitaciones', nav_res: 'Residencias', nav_gallery: 'Galería', nav_exp: 'Experiencias',
+  nav_rooms: 'Habitaciones', nav_res: 'Estancias privadas', nav_gallery: 'Galería', nav_exp: 'Experiencias',
   nav_about: 'Sobre', nav_contact: 'Contacto', nav_faq: 'FAQ', nav_terms: 'Términos',
   book: 'Reservar',
   hero_eyebrow: 'Cascais · Portugal',
@@ -39,9 +39,12 @@ ui: {
   gallery_eyebrow: 'Galería', gallery_h1: 'La casa, las habitaciones, la luz.',
   gallery_p: 'Una mirada al interior de Legasea — las habitaciones, la arquitectura y los espacios comunes de la casa.',
   gallery_rooms: 'Las habitaciones', gallery_house: 'La casa',
-  res_eyebrow: 'Residencias privadas', res_heading: 'Dos residencias privadas en Cascais.',
-  res_intro: 'Junto a las cinco habitaciones de la casa, Legasea ofrece dos residencias privadas — Blue Tide y Casa Rosário. Cada una se reserva de forma separada e independiente de las habitaciones.',
-  res_go: 'Ver residencia', res_back: '← Todas las residencias', res_amenities: 'Comodidades',
+  res_eyebrow: 'Estancias privadas',
+  res_heading: 'Una casa privada y un apartamento privado, ambos en Cascais.',
+  res_intro: 'Junto a las cinco habitaciones de la casa, Legasea ofrece dos opciones privadas: Blue Tide, un apartamento, y Casa Rosário, una casa. Cada una se reserva de forma separada e independiente de las habitaciones.',
+  res_go: 'Ver',
+  res_back: '← Todas las estancias privadas',
+  res_amenities: 'Comodidades',
   res_fact_guests: 'Capacidad', res_fact_bedrooms: 'Habitaciones', res_fact_bathrooms: 'Baños', res_fact_size: 'Superficie',
   exp_eyebrow: 'Experiencias', exp_h1: 'Cascais, a su ritmo.',
   exp_p: 'Descubra lo que Cascais y sus alrededores tienen para ofrecer. Si le interesan actividades, excursiones, clases o experiencias locales, póngase en contacto con nosotros. Estaremos encantados de consultar las opciones disponibles con nuestros socios durante su estancia.',
@@ -83,8 +86,8 @@ exp_items: [
 ],
 residences: {
   'blue-tide': {
-    tagline: 'Una residencia privada de dos habitaciones en el centro de Cascais.',
-    body: 'Blue Tide es una residencia privada de dos habitaciones en el centro de Cascais, a pocos minutos a pie del paseo marítimo y del casco antiguo. Se reserva por separado de las habitaciones de la casa y es enteramente suya durante su estancia.',
+    tagline: 'Un apartamento privado de dos habitaciones en el centro de Cascais.',
+    body: 'Blue Tide es un apartamento privado de dos habitaciones en el centro de Cascais, a pocos minutos a pie del paseo marítimo y del casco antiguo. Se reserva por separado de las habitaciones de la casa y es enteramente suyo durante su estancia.',
     body2: 'Adecuado para dos parejas o una familia con hijos mayores: cuatro personas, dos habitaciones, un baño y una cocina completa.',
     amenities: ['Dos habitaciones','Un baño','Cocina completa','Salón','Wi-Fi','Entrada autónoma'],
   },
