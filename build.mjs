@@ -409,6 +409,7 @@ ${storyHTML}
   </div>
 </section>
 ${gallery}
+${annexeHTML}
 <section class="room-cta">
   <div class="wrap reveal">
     <h2>${c.room_cta_h.replace('{room}', t.name)}</h2>
@@ -836,6 +837,17 @@ for (const r of ROOMS) {
   if (!d.size) roomGaps.push(`${r.slug}.size`);
   if (!d.cap) roomGaps.push(`${r.slug}.cap`);
   if (!d.beds || !ui('en').bed[d.beds]) roomGaps.push(`${r.slug}.beds`);
+
+  if (d.annexe) {
+    const rimgs = roomImgs(r.slug);
+    for (const n of d.annexe.imgs) {
+      if (!rimgs.some(p => p.includes(`-${n}.`))) roomGaps.push(`${r.slug}.annexe.img${n}`);
+    }
+    for (const l of LANGS) {
+      const a = d.annexe.i18n[l];
+      if (!a || !a.eyebrow || !a.name || !a.title || !a.p) roomGaps.push(`${r.slug}.annexe.${l}`);
+    }
+  }
 
   for (const l of LANGS) {
     const t = d.i18n[l];
