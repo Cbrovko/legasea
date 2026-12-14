@@ -101,7 +101,7 @@ export const ROOM_DATA = {
   fisherman: {
     cap: 3, size: 25, beds: 'double_sofa',
     annexe: {
-      imgs: ['08', '09', '10'],
+      imgs: ['09', '10', '11'],
       i18n: {
         en: {
           eyebrow: 'Connecting room',
