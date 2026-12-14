@@ -100,7 +100,6 @@ export const ROOM_UI = {
 export const ROOM_DATA = {
   fisherman: {
     cap: 3, size: 25, beds: 'double_sofa',
-    cap: 3, size: 25, beds: 'double_sofa',
     annexe: {
       imgs: ['08', '09', '10'],
       i18n: {
