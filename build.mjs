@@ -327,7 +327,10 @@ const roomPage = (l, r) => {
   const t = d.i18n[l] || d.i18n.en;
   const imgs = roomImgs(r.slug);
   const hero = imgs[0] || FALLBACK;
-  const rest = imgs.slice(1);
+  const annexe = d.annexe || null;
+  const isAnnexe = (src) => !!annexe && annexe.imgs.some(n => src.includes(`-${n}.`));
+  const rest = imgs.slice(1).filter(src => !isAnnexe(src));
+  const annexeImgs = annexe ? imgs.filter(isAnnexe) : [];
 
   const hasStory = Array.isArray(t.story) && t.story.length > 0;
   const storyHTML = hasStory
