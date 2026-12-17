@@ -576,7 +576,8 @@ const experiencesPage = (l) => {
   const cta = c.exp_cta || c.nav_contact;
 
   const rows = items.map((x, i) => {
-    const src = x.img ? '/assets/img/experiences/' + x.img : '';
+    const file = x.img || EXP_IMGS[i] || '';
+    const src = file ? '/assets/img/experiences/' + file : '';
     const has = !!src && existsSync('.' + src);
     const cls = ['exp-row', has ? '' : 'solo', i % 2 ? 'rev' : ''].filter(Boolean).join(' ');
     const media = has
