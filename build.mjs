@@ -132,6 +132,7 @@ const topbar = (l, path) => {
       ${LANGS.map(x => `<a href="/${x}${path}"${x === l ? ' aria-current="page"' : ''}>${x.toUpperCase()}</a>`).join('')}
     </div>
     
+    ${bookCtas(l, path, 'topbar-book')}
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
