@@ -18,6 +18,7 @@ const FALLBACK = '/assets/img/placeholder.svg';
 const OG = '/assets/img/brand/og.png';
 const OG_LOCALE = { en: 'en_GB', pt: 'pt_PT', fr: 'fr_FR', es: 'es_ES' };
 const IMG_RE = /\.(webp|jpe?g|png|avif|svg)$/i;
+const EXP_IMGS = ['01-surf.webp', '02-foot-bike.webp', '03-boat.webp', '04-food-wine.webp', '05-day-out.webp'];
 
 /* ── sources ──────────────────────────────────────────────── */
 
