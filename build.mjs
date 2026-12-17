@@ -269,7 +269,10 @@ ${topbar(l, '/')}
     <span class="eyebrow">${c.hero_eyebrow}</span>
     <h1>${c.hero_h1}</h1>
     <p>${c.hero_p}</p>
-    <a class="btn-book" href="${BOOK(l)}">${c.book}</a>
+    <div class="hero-ctas">
+      <a class="btn-book" href="${BOOK(l)}">${c.book_room}</a>
+      <a class="btn-book btn-ghost" href="${RES_BOOK(l)}">${c.book_res}</a>
+    </div>
   </div>
 </section>
 <section id="house">
