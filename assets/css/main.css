@@ -193,7 +193,7 @@ section{padding-block:clamp(64px,9vw,124px)}
 
 .topbar-book{padding:.7em 1.4em;font-size:.66rem}
 
-@media(max-width:1000px){
+@media(max-width:1180px){
   .topbar .wrap{
     flex-wrap:wrap;
     padding-block:14px;
@@ -783,7 +783,7 @@ p,.nav a,.lang a,.room .go,.res-card .go,.backlink,.contact-block a,
 .nav{display:flex;flex-wrap:nowrap;gap:1.4rem}
 .lang{display:flex;gap:.55rem}
 .topbar-book{flex:0 0 auto}
-@media(max-width:1000px){
+@media(max-width:1180px){
   .nav{display:none}
   .topbar .wrap{height:70px;flex-wrap:nowrap;padding-block:0;row-gap:0}
   .brand{width:auto;margin-right:auto;text-align:left}
@@ -826,7 +826,7 @@ footer{background:var(--deep);color:rgba(255,255,255,.74)}
 .brand{display:flex;align-items:center;flex:0 0 auto;margin-right:auto;letter-spacing:0}
 .brand img{height:68px;width:auto;mix-blend-mode:multiply}
 
-@media(max-width:1000px){
+@media(max-width:1180px){
   .brand img{height:46px}
 }
 
@@ -909,12 +909,119 @@ footer .foot-mark img{
 
 /* ── connecting room: Fisherman → Surfer ──────────────────── */
 .room-gallery:has(+ .room-annexe){padding-bottom:clamp(24px,3vw,40px)}
+
 .room-annexe{padding-block:clamp(48px,6vw,88px)}
+
 .room-annexe .wrap{
   border-top:1px solid var(--line);
   padding-top:clamp(32px,4vw,52px);
 }
+
 .room-annexe .annexe-head{max-width:660px}
+
+.room-annexe .gallery{margin-top:clamp(48px,6vw,72px)}
+
 .room-annexe h2{margin-bottom:.55em}
-.room-annexe p{color:var(--ink-soft)}
-.room-annexe .gallery{margin-top:clamp(28px,3.5vw,44px)}
+
+.room-annexe .annexe-link{
+  display:inline-block;
+  font-family:var(--sans);
+  font-size:.68rem;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  text-decoration:none;
+  border-bottom:1px solid var(--line);
+  padding-bottom:3px;
+  transition:color .3s var(--ease),border-color .3s var(--ease);
+}
+
+@media(hover:hover){
+  .room-annexe .annexe-link:hover{
+    color:var(--ink);
+    border-color:var(--ink);
+  }
+}
+/* ── mobile navigation ────────────────────────────────────── */
+.nav-toggle,.nav-book{display:none}
+
+@media(max-width:1180px){
+  .topbar .wrap{gap:.75rem}
+
+  .nav-toggle{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:5px;
+    flex:0 0 auto;
+    width:44px;
+    height:44px;
+    padding:0 11px;
+    background:none;
+    border:1px solid var(--line);
+    cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .nav-toggle span{
+    display:block;
+    height:1px;
+    background:var(--ink);
+    transition:transform .3s var(--ease),opacity .3s var(--ease);
+  }
+  .topbar.nav-open .nav-toggle span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .topbar.nav-open .nav-toggle span:nth-child(2){opacity:0}
+  .topbar.nav-open .nav-toggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  .nav{
+    display:none;
+    position:absolute;
+    left:0;
+    right:0;
+    top:100%;
+    width:auto;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0;
+    overflow-x:visible;
+    overflow-y:auto;
+    max-height:calc(100vh - 70px);
+    padding:6px clamp(20px,5vw,64px) 24px;
+    background:var(--paper);
+    border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(11,28,48,.08);
+  }
+  .topbar.nav-open .nav{display:flex}
+
+  .nav a{
+    padding:.95em 0;
+    border-bottom:1px solid var(--line);
+    font-size:.8rem;
+    letter-spacing:.14em;
+  }
+  .nav a:last-of-type{border-bottom:0}
+
+  .nav-book{display:grid;gap:10px;margin-top:18px}
+  .nav .nav-book .btn-book{
+    display:block;
+    text-align:center;
+    padding:1.05em 1.4em;
+    font-size:.72rem;
+    letter-spacing:.18em;
+    border:1px solid var(--ink);
+    color:#fff;
+    background:var(--ink);
+  }
+  .nav .nav-book .btn-ghost{
+    background:transparent;
+    border-color:var(--line);
+    color:var(--ink);
+  }
+
+  .topbar-book{display:none}
+}
+
+/* ── secondary CTA ────────────────────────────────────────── */
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+@media(hover:hover){
+  .btn-ghost:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+}

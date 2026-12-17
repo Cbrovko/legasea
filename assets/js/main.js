@@ -115,4 +115,30 @@
       a.setAttribute('aria-current', 'page');
     }
   });
+
+  /* ---------- mobile nav ---------- */
+
+  var navToggle = document.querySelector('.nav-toggle');
+  if (navToggle && topbar) {
+    var setNav = function (open) {
+      topbar.classList.toggle('nav-open', open);
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+
+    navToggle.addEventListener('click', function () {
+      setNav(!topbar.classList.contains('nav-open'));
+    });
+
+    document.querySelectorAll('#site-nav a').forEach(function (a) {
+      a.addEventListener('click', function () { setNav(false); });
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') setNav(false);
+    });
+
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 1000) setNav(false);
+    });
+  }
 })();

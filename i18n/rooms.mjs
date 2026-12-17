@@ -104,28 +104,24 @@ export const ROOM_DATA = {
       imgs: ['09', '10', '11'],
       i18n: {
         en: {
-          eyebrow: 'Connecting room',
-          name: 'The Surfer room',
-          title: 'When there are four of you',
-          p: "The Fisherman's Room sleeps three. If you book it for four, we open the connecting door to the Surfer room — a quiet, sea-blue room at the back of the house with its own bed. It is not sold on its own, so it is never shared with strangers: the two rooms become one suite for the length of your stay, at the rate quoted when you book."
+          eyebrow: 'Family room',
+          name: 'Connecting room',
+          p: 'Check prices',
         },
         pt: {
-          eyebrow: 'Quarto comunicante',
-          name: 'O quarto do Surfista',
-          title: 'Quando são quatro',
-          p: 'O Quarto do Pescador acomoda três pessoas. Se o reservar para quatro, abrimos a porta de comunicação para o quarto do Surfista — um quarto tranquilo, azul-mar, na parte de trás da casa, com a sua própria cama. Não é vendido separadamente, por isso nunca é partilhado com estranhos: os dois quartos tornam-se uma suite durante a sua estadia, ao valor indicado no momento da reserva.'
+          eyebrow: 'Quarto familiar',
+          name: 'Quarto comunicante',
+          p: 'Consultar preços',
         },
         fr: {
-          eyebrow: 'Chambre communicante',
-          name: 'La chambre du Surfeur',
-          title: 'Quand vous êtes quatre',
-          p: "La Chambre du Pêcheur accueille trois personnes. Si vous la réservez pour quatre, nous ouvrons la porte communicante vers la chambre du Surfeur — une chambre calme, bleu mer, à l'arrière de la maison, avec son propre lit. Elle n'est pas vendue séparément : elle n'est donc jamais partagée avec des inconnus. Les deux chambres deviennent une suite pendant votre séjour, au tarif indiqué au moment de la réservation."
+          eyebrow: 'Chambre familiale',
+          name: 'Chambre communicante',
+          p: 'Voir les tarifs',
         },
         es: {
-          eyebrow: 'Habitación comunicada',
-          name: 'La habitación del Surfista',
-          title: 'Cuando sois cuatro',
-          p: 'La Habitación del Pescador aloja a tres personas. Si la reserva para cuatro, abrimos la puerta comunicante hacia la habitación del Surfista — una habitación tranquila, azul mar, en la parte trasera de la casa, con su propia cama. No se vende por separado, así que nunca se comparte con desconocidos: las dos habitaciones pasan a ser una suite durante su estancia, al precio indicado en el momento de la reserva.'
+          eyebrow: 'Habitación familiar',
+          name: 'Habitación comunicada',
+          p: 'Consultar precios',
         }
       }
     },

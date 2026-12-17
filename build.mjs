@@ -13,6 +13,7 @@ import { ROOM_DATA, ROOM_UI } from './i18n/rooms.mjs';
 
 const STRICT = process.argv.includes('--strict');
 const BOOK = (l) => `${BOOKING_BASE}/${l}/`;
+const RES_BOOK = (l) => `https://www.secure-hotel-booking.com/d-edge/Legasea-Cascais-Guesthouse/JI9T/${l}/DateSelection?_ga=2.3539824.1926892647.1676372952-1887236277.1676372952`;
 const FALLBACK = '/assets/img/placeholder.svg';
 const OG = '/assets/img/brand/og.png';
 const OG_LOCALE = { en: 'en_GB', pt: 'pt_PT', fr: 'fr_FR', es: 'es_ES' };
@@ -96,23 +97,44 @@ ${LANGS.map(x => `<link rel="alternate" hreflang="${x}" href="${BASE}/${x}${path
 </head>
 <body>`;
 
+const bookCtas = (l, path, cls) => {
+  const c = C[l];
+  const resPath = path.startsWith('/private-residences');
+  const dual = !resPath && !path.startsWith('/rooms');
+  const out = [];
+
+  if (resPath) {
+    out.push(`<a class="btn-book ${cls}" href="${RES_BOOK(l)}">${c.book_res}</a>`);
+  } else {
+    out.push(`<a class="btn-book ${cls}" href="${BOOK(l)}">${dual ? c.book_room : c.book}</a>`);
+    if (dual) out.push(`<a class="btn-book btn-ghost ${cls}" href="${RES_BOOK(l)}">${c.book_res}</a>`);
+  }
+
+  return out.join('\n    ');
+};
+
 const topbar = (l, path) => {
   const c = C[l];
+
   return `<header class="topbar">
   <div class="wrap">
     <a class="brand" href="/${l}/"><img src="/assets/img/brand/logo-navy.png" alt="Legasea" width="1280" height="720"></a>
-    <nav class="nav">
+    <nav class="nav" id="site-nav">
       <a href="/${l}/rooms/">${c.nav_rooms}</a>
       <a href="/${l}/private-residences/">${c.nav_res}</a>
       <a href="/${l}/gallery/">${c.nav_gallery}</a>
       <a href="/${l}/experiences/">${c.nav_exp}</a>
       <a href="/${l}/about/">${c.nav_about}</a>
       <a href="/${l}/contact/">${c.nav_contact}</a>
+      <div class="nav-book">${bookCtas(l, path, '')}</div>
     </nav>
     <div class="lang">
       ${LANGS.map(x => `<a href="/${x}${path}"${x === l ? ' aria-current="page"' : ''}>${x.toUpperCase()}</a>`).join('')}
     </div>
-    <a class="btn-book topbar-book" href="${BOOK(l)}">${c.book}</a>
+    
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>`;
 };
@@ -375,8 +397,8 @@ const roomPage = (l, r) => {
   <div class="wrap">
     <div class="annexe-head reveal">
       <span class="eyebrow">${ax.eyebrow} · ${ax.name}</span>
-      <h2>${ax.title}</h2>
-      <p>${ax.p}</p>
+      ${ax.title ? `<h2>${ax.title}</h2>` : ''}
+      <a class="annexe-link" href="${BOOK(l)}">${ax.p}</a>
     </div>
     <div class="gallery">${annexeImgs.map(src => `<img src="${src}" alt="${ax.name}" loading="lazy">`).join('')}</div>
   </div>
@@ -799,7 +821,7 @@ for (const f of htmlFiles) {
 }
 
 const KEYS = [
-  'title', 'desc', 'book',
+  'title', 'desc', 'book', 'book_room', 'book_res',
   'hero_eyebrow', 'hero_h1', 'hero_p',
   'house_eyebrow', 'house_h2', 'house_p',
   'rooms_eyebrow', 'rooms_h2', 'rooms_p', 'rooms_go', 'guests',
@@ -851,7 +873,7 @@ for (const r of ROOMS) {
     }
     for (const l of LANGS) {
       const a = d.annexe.i18n[l];
-      if (!a || !a.eyebrow || !a.name || !a.title || !a.p) roomGaps.push(`${r.slug}.annexe.${l}`);
+      if (!a || !a.eyebrow || !a.name || !a.p) roomGaps.push(`${r.slug}.annexe.${l}`);
     }
   }
 
