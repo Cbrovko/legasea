@@ -7,7 +7,6 @@ ui: {
   book: 'Reservar',
   book_room: 'Reservar um quarto',
     book_res: 'Reservar uma residência privada',
-    book_here: 'RESERVE AQUI',
   hero_eyebrow: 'Cascais · Portugal',
   hero_h1: 'Fique no coração de Cascais.',
   hero_p: 'No centro de Cascais, o Legasea reúne o carácter de uma casa histórica e a simplicidade de uma estadia independente. Chegue, instale-se e descubra a vila ao seu ritmo.',
