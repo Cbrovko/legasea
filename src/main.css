@@ -744,7 +744,7 @@ h1,h2,h3,h4{color:var(--ink)}
 /* ---------- secondary text + accents ---------- */
 p,.nav a,.lang a,.room .go,.res-card .go,.backlink,.contact-block a,
 .contact-block p,.card-bed,.lead,.section-head p,.room-lead,.faq-a,
-.term-item p,.room-story p,.room .note,.res-amenities li,.enq-form label{
+.term-item p,.room-story p,.res-amenities li,.enq-form label{
   color:var(--ink-soft);
 }
 .nav a:hover,.lang a:hover{color:var(--ink)}
