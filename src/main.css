@@ -803,7 +803,7 @@ footer{background:var(--deep);color:rgba(255,255,255,.74)}
 .enquire{background:var(--paper-2);border-top:1px solid var(--line)}
 
 /* ---------- brand mark ---------- */
-.topbar{background:#F6F7F7;isolation:isolate}
+.topbar{isolation:isolate}
 
 .brand{display:flex;align-items:center;flex:0 0 auto;margin-right:auto;letter-spacing:0}
 .brand img{height:68px;width:auto;mix-blend-mode:multiply}
