@@ -734,9 +734,6 @@ footer .wrap{
   /* remap the base tokens so the whole sheet follows */
   --bone:#F6F7F7;
   --bone-2:#EAEDEE;
-  --teal:#0E7C72;
-  --teal-d:#0A6459;
-  --blue:#0B1C30;
 }
 
 body{background:var(--paper);color:var(--ink)}
