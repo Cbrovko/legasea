@@ -6,8 +6,6 @@
 (function () {
   'use strict';
 
-  document.body.dataset.js = '1';
-
   /* ---------- reveal on scroll ---------- */
 
   var revealables = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
