@@ -138,7 +138,7 @@
     });
 
     window.addEventListener('resize', function () {
-      if (window.innerWidth > 1000) setNav(false);
+      if (window.innerWidth > 1180) setNav(false);
     });
   }
 })();
