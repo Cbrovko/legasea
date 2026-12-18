@@ -6,8 +6,6 @@
 (function () {
   'use strict';
 
-  document.body.dataset.js = '1';
-
   /* ---------- reveal on scroll ---------- */
 
   var revealables = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
@@ -138,7 +136,7 @@
     });
 
     window.addEventListener('resize', function () {
-      if (window.innerWidth > 1000) setNav(false);
+      if (window.innerWidth > 1180) setNav(false);
     });
   }
 })();
