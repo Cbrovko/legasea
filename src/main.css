@@ -921,8 +921,6 @@ footer .foot-mark img{
 
 .room-annexe .gallery{margin-top:clamp(48px,6vw,72px)}
 
-.room-annexe h2{margin-bottom:.55em}
-
 .room-annexe .annexe-link{
   display:inline-block;
   font-family:var(--sans);
