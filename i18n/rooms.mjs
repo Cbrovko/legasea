@@ -44,7 +44,7 @@ export const ROOM_UI = {
     am: {
       aircon: 'Ar condicionado', water: 'Água de cortesia', wifi: 'Wi-Fi gratuito',
       hairdryer: 'Secador de cabelo', hygiene: 'Produtos de higiene', kettle: 'Chaleira',
-      nosmoking: 'Não fumadores', safe: 'Cofre', breakfast: 'Pequeno-almoço biológico caseiro'
+      nosmoking: 'Não fumadores', safe: 'Cofre'
     }
   },
   fr: {
@@ -68,7 +68,7 @@ export const ROOM_UI = {
     am: {
       aircon: 'Climatisation', water: 'Eau offerte', wifi: 'Wi-Fi gratuit',
       hairdryer: 'Sèche-cheveux', hygiene: "Produits d'hygiène", kettle: 'Bouilloire',
-      nosmoking: 'Non-fumeur', safe: 'Coffre-fort', breakfast: 'Petit-déjeuner bio maison'
+      nosmoking: 'Non-fumeur', safe: 'Coffre-fort'
     }
   },
   es: {
@@ -92,7 +92,7 @@ export const ROOM_UI = {
     am: {
       aircon: 'Aire acondicionado', water: 'Agua de cortesía', wifi: 'Wi-Fi gratuito',
       hairdryer: 'Secador de pelo', hygiene: 'Productos de higiene', kettle: 'Hervidor',
-      nosmoking: 'No fumadores', safe: 'Caja fuerte', breakfast: 'Desayuno ecológico casero'
+      nosmoking: 'No fumadores', safe: 'Caja fuerte'
     }
   }
 };
