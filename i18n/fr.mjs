@@ -6,7 +6,7 @@ ui: {
   nav_about: 'À propos', nav_contact: 'Contact', nav_faq: 'FAQ', nav_terms: 'Mentions',
   book: 'Réserver',
   book_room: 'Réserver une chambre',
-    book_res: 'Réserver une résidence privée',
+   book_res: 'Réserver une résidence privée',
   hero_eyebrow: 'Cascais · Portugal',
   hero_h1: 'Séjournez au cœur de Cascais.',
   hero_p: "Au centre de Cascais, Legasea réunit le caractère d'une maison historique et la simplicité d'un séjour indépendant. Arrivez, installez-vous et découvrez la ville à votre rythme.",
