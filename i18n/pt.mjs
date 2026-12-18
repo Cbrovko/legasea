@@ -60,7 +60,7 @@ ui: {
   terms_eyebrow: 'Termos', terms_h1: 'Termos e condições.',
   contact_page_eyebrow: 'Contactos', contact_page_h1: 'Fale connosco.',
   contact_page_p: 'Dúvidas sobre um quarto, datas ou uma residência — telefone ou escreva. Ajudamos a planear a sua estadia em Cascais.',
-  contact_bookings: 'Reservas', contact_assistance: 'Assistência',
+  contact_bookings: 'Reservas',
   contact_address: 'Morada', contact_address_v: 'Rua Nova da Alfarrobeira 5<br>2750-452 Cascais, Portugal',
   contact_phone: 'Telefone',
   form_name: 'Nome', form_email: 'Email', form_msg: 'Mensagem', form_send: 'Enviar mensagem',
