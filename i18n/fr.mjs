@@ -60,7 +60,7 @@ ui: {
   terms_eyebrow: 'Mentions', terms_h1: 'Conditions générales.',
   contact_page_eyebrow: 'Contact', contact_page_h1: 'Parlons-en.',
   contact_page_p: 'Une question sur une chambre, des dates ou une résidence — appelez-nous ou écrivez-nous. Nous vous aiderons à préparer votre séjour à Cascais.',
-  contact_bookings: 'Réservations', contact_assistance: 'Assistance',
+  contact_bookings: 'Réservations',
   contact_address: 'Adresse', contact_address_v: 'Rua Nova da Alfarrobeira 5<br>2750-452 Cascais, Portugal',
   contact_phone: 'Téléphone',
   form_name: 'Nom', form_email: 'Email', form_msg: 'Message', form_send: 'Envoyer',
