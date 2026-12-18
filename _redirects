@@ -1,5 +1,5 @@
 /build.mjs /404 404
 /content.mjs /404 404
 /src/* /404 404
-/package.json /404 404
-/package-lock.json /404 404
+/i18n/* /404 404
+/watch.ps1 /404 404
