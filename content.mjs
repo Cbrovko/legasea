@@ -4,7 +4,7 @@ import fr from './i18n/fr.mjs';
 import es from './i18n/es.mjs';
 
 export const LANGS = ['en', 'pt', 'fr', 'es'];
-export const BASE = 'https://legasea.pt/';
+export const BASE = 'https://legasea.pt';
 export const BOOKING_BASE = 'https://www.secure-hotel-booking.com/smart/Legasea-Cascais-Guesthouse/JI9T';
 export const INCLUDE_ORIGINAL_CLAIMS = false;
 
