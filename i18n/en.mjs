@@ -44,7 +44,7 @@ ui: {
   gallery_rooms: 'The rooms', gallery_house: 'The house',
   res_eyebrow: 'Private residences',
   res_heading: 'A private house and a private apartment, both in Cascais.',
-  res_intro: 'Alongside the five rooms of the house, Legasea has two private options: Blue Tide, an apartment, and Casa Rosario, a house. Each is booked separately and independently of the rooms.',
+  res_intro: 'Alongside the five rooms of the house, Legasea has two private options: Blue Tide, an apartment, and Casa Rosário, a house. Each is booked separately and independently of the rooms.',
   res_go: 'View',
   res_cta_h: 'Book {room}.',
   res_back: '← All private residences',
