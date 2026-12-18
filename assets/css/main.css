@@ -124,7 +124,7 @@ section{padding-block:clamp(64px,9vw,124px)}
   position:sticky;
   top:0;
   z-index:60;
-  background:rgba(247,244,239,.94);
+  background:#F6F7F7;
   -webkit-backdrop-filter:blur(14px);
   backdrop-filter:blur(14px);
   border-bottom:1px solid var(--line);
