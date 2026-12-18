@@ -288,7 +288,7 @@ section{padding-block:clamp(64px,9vw,124px)}
 }
 .room .meta{padding-top:20px}
 .room h3{margin-bottom:.2em}
-.room .note{font-size:.9rem;line-height:1.6;margin:.5em 0 0}
+.room .card-bed{font-size:.9rem;line-height:1.6;margin:.5em 0 0}
 
 .room .cap,
 .res-card .cap{
