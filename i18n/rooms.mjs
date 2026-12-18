@@ -20,7 +20,7 @@ export const ROOM_UI = {
     am: {
       aircon: 'Air conditioning', water: 'Complimentary water', wifi: 'Free Wi-Fi',
       hairdryer: 'Hair dryer', hygiene: 'Hygiene products', kettle: 'Kettle',
-      nosmoking: 'Non-smoking', safe: 'Safety box', breakfast: 'Organic homemade breakfast'
+      nosmoking: 'Non-smoking', safe: 'Safety box'
     }
   },
   pt: {
