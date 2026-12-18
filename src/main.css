@@ -990,7 +990,7 @@ footer .foot-mark img{
     font-size:.8rem;
     letter-spacing:.14em;
   }
-  .nav a:last-of-type{border-bottom:0}
+  .nav a:nth-last-of-type(2){border-bottom:0}
 
   .nav-book{display:grid;gap:10px;margin-top:18px}
   .nav .nav-book .btn-book{
