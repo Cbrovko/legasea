@@ -139,17 +139,6 @@ section{padding-block:clamp(64px,9vw,124px)}
   min-height:72px;
 }
 
-.brand{
-  font-family:var(--serif);
-  font-size:.95rem;
-  letter-spacing:.32em;
-  text-transform:uppercase;
-  text-decoration:none;
-  color:var(--ink);
-  margin-right:auto;
-  white-space:nowrap;
-}
-
 .nav{
   display:flex;
   gap:clamp(12px,1.8vw,24px);
