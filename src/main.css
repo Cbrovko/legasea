@@ -375,8 +375,7 @@ section{padding-block:clamp(64px,9vw,124px)}
   font-size:clamp(1.02rem,1.5vw,1.16rem);
 }
 
-.room-facts,
-.res-facts{
+.room-facts{
   display:flex;
   flex-wrap:wrap;
   gap:clamp(24px,4vw,56px);
