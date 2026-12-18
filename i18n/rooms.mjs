@@ -4,11 +4,11 @@ export const ROOM_UI = {
     story_eyebrow: 'Room details', room_block: 'The room', amenities_h: 'Amenities',
     common_h: 'Shared space',
     common_p: 'The living room is the only shared space in the house, with a mini-fridge for guests.',
-    common_original: 'All guests have access to the various common areas: main courtyard, garden, co-work, shop, living-room, showers, wc, and upper terrace where Yoga and Ginástica Natural classes take place.',
+    
     bed: {
       double_twin: 'Double bed or two singles',
       double_sofa: 'Double bed + sofa-bed',
-      double_twin_sofa: 'Double or two singles + sofa-bed for two',
+      double_twin_sofa: 'Double or two singles + sofa-bed',
       suite: 'Suite: bedroom (double or two singles) + living area with two singles'
     },
     bed_short: {
@@ -28,11 +28,11 @@ export const ROOM_UI = {
     story_eyebrow: 'Detalhes do quarto', room_block: 'O quarto', amenities_h: 'Comodidades',
     common_h: 'Espaço comum',
     common_p: 'A sala de estar é o único espaço comum da casa e dispõe de um mini-frigorífico para os hóspedes.',
-    common_original: 'Todos os hóspedes têm acesso às várias áreas comuns: pátio principal, jardim, co-work, loja, sala de estar, duches, wc e terraço superior onde decorrem as aulas de Yoga e Ginástica Natural.',
+   
     bed: {
       double_twin: 'Cama de casal ou duas individuais',
       double_sofa: 'Cama de casal + sofá-cama',
-      double_twin_sofa: 'Cama de casal ou duas individuais + sofá-cama para dois',
+      double_twin_sofa: 'Cama de casal ou duas individuais + sofá-cama',
       suite: 'Suite: quarto (casal ou duas individuais) + sala com duas individuais'
     },
     bed_short: {
@@ -52,11 +52,11 @@ export const ROOM_UI = {
     story_eyebrow: 'Détails de la chambre', room_block: 'La chambre', amenities_h: 'Équipements',
     common_h: 'Espace commun',
     common_p: "Le salon est le seul espace commun de la maison et dispose d'un mini-réfrigérateur pour les hôtes.",
-    common_original: "Tous les hôtes ont accès aux différents espaces communs : cour principale, jardin, co-work, boutique, salon, douches, wc et terrasse supérieure où ont lieu les cours de Yoga et de Ginástica Natural.",
+    
     bed: {
       double_twin: 'Lit double ou deux lits simples',
        double_sofa: 'Lit double + canapé-lit',
-      double_twin_sofa: 'Lit double ou deux lits simples + canapé-lit pour deux',
+      double_twin_sofa: 'Lit double ou deux lits simples + canapé-lit',
       suite: 'Suite : chambre (lit double ou deux lits simples) + séjour avec deux lits simples'
     },
     bed_short: {
@@ -76,11 +76,11 @@ export const ROOM_UI = {
     story_eyebrow: 'Detalles de la habitación', room_block: 'La habitación', amenities_h: 'Comodidades',
     common_h: 'Espacio común',
     common_p: 'El salón es el único espacio común de la casa y dispone de un mini-frigorífico para los huéspedes.',
-    common_original: 'Todos los huéspedes tienen acceso a las distintas zonas comunes: patio principal, jardín, co-work, tienda, salón, duchas, wc y terraza superior donde se imparten clases de Yoga y Ginástica Natural.',
+    
     bed: {
       double_twin: 'Cama de matrimonio o dos individuales',
       double_sofa: 'Cama de matrimonio + sofá-cama',
-      double_twin_sofa: 'Cama de matrimonio o dos individuales + sofá-cama para dos',
+      double_twin_sofa: 'Cama de matrimonio o dos individuales + sofá-cama',
       suite: 'Suite: dormitorio (matrimonio o dos individuales) + salón con dos individuales'
     },
     bed_short: {
@@ -208,11 +208,11 @@ export const ROOM_DATA = {
   },
 
   varina: {
-    cap: 4, size: 25, beds: 'double_twin_sofa',
+    cap: 3, size: 25, beds: 'double_twin_sofa',
     i18n: {
       en: {
         name: 'Varina Room',
-        copy: 'Private double or twin, up to four people. 25 m² with a double bed or two singles, plus a sofa-bed for two more, and a private bathroom.',
+        copy: 'Private double or twin, up to three people. 25 m² with a double bed or two singles, plus a sofa-bed for one more, and a private bathroom.',
         story_title: 'Antonia, the Varina',
         story: [
           'Antonia is shy, and her deep blue eyes are her window to the world. She is cautious, because choice carries opposite and simultaneous weights. Shyness gives you room to think. Antonia thinks that people are constantly searching for something. What a curious thing that is — search. The urge for something finally to arrive. One doesn\'t know what, one only knows there is an urgent need. Whatever it is. Demand is the inverse state of the encounter.',
@@ -221,7 +221,7 @@ export const ROOM_DATA = {
       },
       pt: {
         name: 'Quarto da Varina',
-        copy: 'Casal ou duas individuais, até quatro pessoas. 25 m² com cama de casal ou duas individuais, mais sofá-cama para dois, e casa de banho privada.',
+        copy: 'Casal ou duas individuais, até três pessoas. 25 m² com cama de casal ou duas individuais, mais sofá-cama para mais uma pessoa, e casa de banho privada.',
         story_title: 'Antonia, a Varina',
         story: [
           'A Antonia é tímida, e os seus olhos azuis profundos são a sua janela para o mundo. É cautelosa, porque a escolha tem pesos opostos e simultâneos. A timidez dá-nos espaço para pensar. A Antonia acha que as pessoas estão constantemente à procura de algo. Que coisa curiosa é a procura. O impulso para que algo finalmente chegue. Não se sabe o quê, sabe-se apenas que há uma necessidade urgente. Seja o que for. A exigência é o estado inverso do encontro.',
@@ -230,7 +230,7 @@ export const ROOM_DATA = {
       },
       fr: {
         name: 'Chambre Varina',
-        copy: "Lit double ou deux lits simples, jusqu'à quatre personnes. 25 m² avec un lit double ou deux lits simples, plus un canapé-lit pour deux personnes de plus, et une salle de bain privative.",
+        copy: "Lit double ou deux lits simples, jusqu'à trois personnes. 25 m² avec un lit double ou deux lits simples, plus un canapé-lit pour une personne de plus, et une salle de bain privative.",
         story_title: 'Antonia, la Varina',
         story: [
           "Antonia est timide, et ses yeux bleu profond sont sa fenêtre sur le monde. Elle est prudente, car le choix porte des poids opposés et simultanés. La timidité laisse de la place pour penser. Antonia pense que les gens sont constamment à la recherche de quelque chose. Quelle chose curieuse que la recherche. L'élan vers quelque chose qui doit enfin arriver. On ne sait pas quoi, on sait seulement qu'il y a un besoin urgent. Quoi que ce soit. L'exigence est l'état inverse de la rencontre.",
@@ -239,7 +239,7 @@ export const ROOM_DATA = {
       },
       es: {
         name: 'Habitación de la Varina',
-        copy: 'Cama de matrimonio o dos individuales, hasta cuatro personas. 25 m² con cama de matrimonio o dos individuales, más sofá-cama para dos, y baño privado.',
+        copy: 'Cama de matrimonio o dos individuales, hasta tres personas. 25 m² con cama de matrimonio o dos individuales, más sofá-cama para una persona más, y baño privado.',
         story_title: 'Antonia, la Varina',
         story: [
           'Antonia es tímida, y sus ojos azul profundo son su ventana al mundo. Es cauta, porque la elección tiene pesos opuestos y simultáneos. La timidez da espacio para pensar. Antonia piensa que las personas están constantemente buscando algo. Qué cosa tan curiosa es la búsqueda. El impulso de que algo llegue por fin. Uno no sabe qué, solo sabe que hay una necesidad urgente. Sea lo que sea. La exigencia es el estado inverso del encuentro.',

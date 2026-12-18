@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 
 import {
   LANGS, C, ROOMS, RESIDENCES,
-  BASE, BOOKING_BASE, INCLUDE_ORIGINAL_CLAIMS, AMENITIES
+  BASE, BOOKING_BASE, AMENITIES
 } from './content.mjs';
 
 import { ROOM_DATA, ROOM_UI } from './i18n/rooms.mjs';
@@ -13,12 +13,12 @@ import { ROOM_DATA, ROOM_UI } from './i18n/rooms.mjs';
 
 const STRICT = process.argv.includes('--strict');
 const BOOK = (l) => `${BOOKING_BASE}/${l}/`;
-const RES_BOOK = (l) => `https://www.secure-hotel-booking.com/d-edge/Legasea-Cascais-Guesthouse/JI9T/${l}/DateSelection?_ga=2.3539824.1926892647.1676372952-1887236277.1676372952`;
+const RES_BOOK = () => 'https://be.heytravel.net/c38fc00f-890d-447e-99ac-2f7ad7903968';
 const FALLBACK = '/assets/img/placeholder.svg';
 const OG = '/assets/img/brand/og.png';
 const OG_LOCALE = { en: 'en_GB', pt: 'pt_PT', fr: 'fr_FR', es: 'es_ES' };
 const IMG_RE = /\.(webp|jpe?g|png|avif|svg)$/i;
-const EXP_IMGS = ['01-surf.webp', '02-foot-bike.webp', '03-boat.webp', '04-food-wine.webp', '05-day-out.webp'];
+const EXP_IMGS = ['surf.webp', 'bike.webp', 'boat.webp', 'food.webp', 'daytrip.webp'];
 
 /* ── sources ──────────────────────────────────────────────── */
 
@@ -44,7 +44,6 @@ const JS_VER  = VER(JS);
 
 const ui = (l) => ROOM_UI[l] || ROOM_UI.en;
 const roomData = (slug) => ROOM_DATA[slug] || null;
-const amenKeys = () => INCLUDE_ORIGINAL_CLAIMS ? [...AMENITIES, 'breakfast'] : [...AMENITIES];
 
 /* ── images ───────────────────────────────────────────────── */
 
@@ -132,7 +131,6 @@ const topbar = (l, path) => {
     <div class="lang">
       ${LANGS.map(x => `<a href="/${x}${path}"${x === l ? ' aria-current="page"' : ''}>${x.toUpperCase()}</a>`).join('')}
     </div>
-    
     ${bookCtas(l, path, 'topbar-book')}
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
       <span></span><span></span><span></span>
@@ -383,12 +381,12 @@ const roomPage = (l, r) => {
     .map(p => `<div class="fact"><span>${p[0]}</span><span>${p[1]}</span></div>`)
     .join('');
 
-  const amenHTML = amenKeys()
+  const amenHTML = AMENITIES
     .map(k => u.am[k] ? `<li class="amen-item">${u.am[k]}</li>` : '')
     .filter(Boolean)
     .join('');
 
-  const commonText = INCLUDE_ORIGINAL_CLAIMS ? u.common_original : u.common_p;
+  const commonText = u.common_p;
 
   const gallery = rest.length
     ? `<section class="room-gallery">
@@ -567,6 +565,13 @@ ${topbar(l, `/private-residences/${r.slug}/`)}
   </div>
 </section>
 ${gallery}
+<section class="room-cta">
+  <div class="wrap reveal">
+    <h2>${c.res_cta_h.replace('{room}', r.name)}</h2>
+    <p>${c.room_cta_p}</p>
+    <a class="btn-book" href="${RES_BOOK(l)}">${c.room_cta_btn}</a>
+  </div>
+</section>
 ${footer(l)}`;
 };
 
@@ -844,7 +849,7 @@ const KEYS = [
   'gallery_eyebrow', 'gallery_h1', 'gallery_p',
   'gallery_rooms', 'gallery_house',
   'res_eyebrow', 'res_heading', 'res_intro', 'res_go', 'res_back',
-  'res_amenities', 'res_fact_guests', 'res_fact_bedrooms',
+  'res_cta_h', 'res_amenities', 'res_fact_guests', 'res_fact_bedrooms',
   'res_fact_bathrooms', 'res_fact_size',
   'exp_eyebrow', 'exp_h1', 'exp_p', 'exp_note',
   'exp_note_eyebrow', 'exp_note_h', 'exp_cta',
@@ -852,7 +857,7 @@ const KEYS = [
   'faq_eyebrow', 'faq_h1', 'faq_p',
   'terms_eyebrow', 'terms_h1',
   'contact_page_eyebrow', 'contact_page_h1', 'contact_page_p',
-'contact_bookings', 'contact_assistance', 'contact_address', 'contact_address_v', 'contact_phone',
+'contact_bookings', 'contact_address', 'contact_address_v', 'contact_phone',
   'form_name', 'form_email', 'form_msg', 'form_send', 'form_ok', 'form_err'
 ];
 
@@ -892,7 +897,7 @@ for (const r of ROOMS) {
 }
 
 for (const l of LANGS) {
-  for (const k of amenKeys()) {
+  for (const k of AMENITIES) {
     if (!ROOM_UI[l].am[k]) amGaps.push(`${l}.am.${k}`);
   }
   for (const k of ['size', 'beds', 'bath', 'bath_v', 'story_eyebrow', 'room_block', 'amenities_h', 'common_h', 'common_p']) {
@@ -975,6 +980,6 @@ console.log('  ✓ assets written');
 console.log(`  ✓ book buttons → ${BOOKING_BASE}/<lang>/`);
 console.log(`  ✓ ${ROOMS.length} rooms × ${LANGS.length} languages`);
 console.log(`  ✓ ${RESIDENCES.length} residences × ${LANGS.length} languages`);
-console.log(`  ✓ amenities: ${amenKeys().length} per room`);
-console.log(`  ✓ claims: ${INCLUDE_ORIGINAL_CLAIMS ? 'ORIGINAL' : 'brief-compliant'}`);
+console.log(`  ✓ amenities: ${AMENITIES.length} per room`);
+console.log('  ✓ claims: brief-compliant');
 console.log('\n  Ready to deploy.\n');

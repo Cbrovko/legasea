@@ -1087,3 +1087,21 @@ footer .foot-mark img{
 /* ── page hero breathing room ─────────────────────────────── */
 .page-hero h1{margin-bottom:.45em;line-height:1.08}
 .page-hero .lead{max-width:52ch;margin-bottom:0}
+
+/* ── end-of-gallery book link ─────────────────────────────── */
+.book-here-wrap{padding-block:clamp(32px,4vw,52px) clamp(40px,5vw,64px)}
+.book-here{
+  display:inline-block;
+  font-family:var(--sans);
+  font-size:.68rem;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--ink);
+  text-decoration:none;
+  border-bottom:1px solid var(--ink);
+  padding-bottom:4px;
+  transition:color .3s var(--ease),border-color .3s var(--ease);
+}
+@media(hover:hover){
+  .book-here:hover{color:var(--sea);border-color:var(--sea)}
+}
